@@ -2,7 +2,7 @@
 
 > **Nota de Control:** Este tablero se gestiona de forma manual en base al seguimiento de la planilla interna del proyecto. Todos los campos marcados con ✏️ deben actualizarse manualmente al cierre de cada Sprint (retrospectiva), tomando los datos desde la planilla interna y desde Linear.
 >
-> **Última actualización:** ✏️ `DD/MM/AAAA` — por: ✏️ `Nombre`
+> **Última actualización:** ✏️ `23/08/2026` — por: ✏️ `Daiana`
 
 ---
 
@@ -17,7 +17,7 @@
 | Historias de Usuario totales | 26 (Anexo 5 — Product Backlog) |
 | Paquetes de trabajo totales (EDT) | 51 (Anexo 4 — Diccionario EDT) |
 | Story Points totales | 202 pts (120 Must + 38 Should + 44 Could) |
-| **Sprint actual** | ✏️ *(actualizar)* |
+| **Sprint actual** | ✏️ *2* |
 | **Story Points completados a la fecha** | ✏️ *(actualizar)* |
 | **% Avance global** | ✏️ *(actualizar)* |
 
