@@ -172,27 +172,3 @@ xychart-beta
 > | Sprint 8 | 8 | ✏️ |
 > | Sprint 9 (cond.) | 44 | ✏️ |
 
-### Estructura de Desglose de Trabajo (EDT) — Anexo 3/4
-
-```mermaid
-%%{init: {'theme':'base', 'themeVariables': {
-  'primaryColor': '#2d3748',
-  'primaryTextColor': '#ffffff',
-  'primaryBorderColor': '#63b3ed',
-  'lineColor': '#a0aec0',
-  'tertiaryColor': '#1a202c'
-}}}%%
-flowchart TD
-    ROOT["1.0 BistroLink<br/>Plataforma gastronómica"]
-    ROOT --> A1["1.1 Gestión del proyecto<br/>6 paquetes"]
-    ROOT --> A2["1.2 Arquitectura y datos<br/>11 paquetes"]
-    ROOT --> A3["1.3 Núcleo · Comensal<br/>6 paquetes"]
-    ROOT --> A4["1.4 Núcleo · Sala y Cocina<br/>4 paquetes"]
-    ROOT --> A5["1.5 Pagos y Facturación CFE<br/>8 paquetes"]
-    ROOT --> A6["1.6 POS y Reportes<br/>3 paquetes"]
-    ROOT --> A7["1.7 Administración<br/>3 paquetes"]
-    ROOT --> A8["1.8 Calidad y Seguridad<br/>6 paquetes"]
-    ROOT --> A9["1.9 Valor Agregado cond.<br/>4 paquetes"]
-
-    style A9 stroke-dasharray: 5 5,stroke:#63b3ed,color:#ffffff
-```
