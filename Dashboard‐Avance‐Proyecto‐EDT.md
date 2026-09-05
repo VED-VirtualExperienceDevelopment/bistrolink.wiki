@@ -30,24 +30,7 @@
 | 🟪 Valor Agregado (cond.) | 9 | 4 | 44 (Could) | ✏️ | ✏️ |
 | **Total** | **1–9** | **26** | **202** | ✏️ | ✏️ |
 
-### Avance por Área EDT (Anexo 4 — Diccionario de la EDT)
 
-| Área | Nombre | Paquetes totales | Completados | En progreso | Pendientes | % Avance | Responsable principal |
-|---|---|:---:|:---:|:---:|:---:|:---:|---|
-| 1.1 | Gestión del Proyecto | 6 | ✏️ | ✏️ | ✏️ | ✏️ | Scrum Master |
-| 1.2 | Arquitectura, Infraestructura y Datos | 11 | ✏️ | ✏️ | ✏️ | ✏️ | DevOps Engineer |
-| 1.3 | Núcleo — Experiencia del Comensal | 6 | ✏️ | ✏️ | ✏️ | ✏️ | Equipo de desarrollo |
-| 1.4 | Núcleo — Operación de Sala y Cocina | 4 | ✏️ | ✏️ | ✏️ | ✏️ | Equipo de desarrollo |
-| 1.5 | Pagos y Facturación Electrónica (CFE) | 8 | ✏️ | ✏️ | ✏️ | ✏️ | Equipo de desarrollo |
-| 1.6 | Integración con POS y Reportes | 3 | ✏️ | ✏️ | ✏️ | ✏️ | Equipo de desarrollo |
-| 1.7 | Administración y Backoffice | 3 | ✏️ | ✏️ | ✏️ | ✏️ | Full-Stack Developer |
-| 1.8 | Calidad y Seguridad | 6 | ✏️ | ✏️ | ✏️ | ✏️ | QA / Security Engineer |
-| 1.9 | Valor Agregado (condicional) | 4 | ✏️ | ✏️ | ✏️ | ✏️ | Equipo de desarrollo |
-| | **Total** | **51** | ✏️ | ✏️ | ✏️ | ✏️ | |
-
-> ℹ️ Los paquetes del área **1.9** son condicionales — su ejecución depende de la velocidad acumulada del equipo al cierre del Sprint 8 (retrospectiva de decisión sobre el Sprint 9).
-
----
 
 ## 📈 Gráficos y Esquemas de Avance
 
