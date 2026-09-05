@@ -17,7 +17,7 @@
 | Historias de Usuario totales | 26 (Anexo 5 — Product Backlog) |
 | Paquetes de trabajo totales (EDT) | 51 (Anexo 4 — Diccionario EDT) |
 | Story Points totales | 202 pts (120 Must + 38 Should + 44 Could) |
-| **Sprint actual** | ✏️ *2* |
+| **Sprint actual** | ✏️ *3* |
 | **Story Points completados a la fecha** | ✏️ *(actualizar)* |
 | **% Avance global** | ✏️ *(actualizar)* |
 
@@ -54,6 +54,27 @@
 ### Cronograma general (Anexo 7 — Diagrama de Gantt)
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {
+  'primaryColor': '#2b6cb0',
+  'primaryTextColor': '#ffffff',
+  'primaryBorderColor': '#63b3ed',
+  'lineColor': '#a0aec0',
+  'secondaryColor': '#805ad5',
+  'tertiaryColor': '#1a202c',
+  'textColor': '#f0f0f0',
+  'taskTextColor': '#ffffff',
+  'taskTextOutsideColor': '#f0f0f0',
+  'activeTaskBkgColor': '#e05263',
+  'activeTaskBorderColor': '#ffffff',
+  'doneTaskBkgColor': '#38a169',
+  'doneTaskBorderColor': '#ffffff',
+  'critBkgColor': '#e53e3e',
+  'critBorderColor': '#ffffff',
+  'sectionBkgColor': '#2d3748',
+  'sectionBkgColor2': '#1a202c',
+  'gridColor': '#4a5568',
+  'todayLineColor': '#f56565'
+}}}%%
 gantt
     title BistroLink — Cronograma del Proyecto (03/08 – 10/12/2026)
     dateFormat  YYYY-MM-DD
@@ -92,6 +113,17 @@ gantt
 ### Distribución de Story Points por prioridad (MoSCoW)
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {
+  'pieOuterStrokeWidth': '2px',
+  'pieOpacity': 1,
+  'pieSectionTextColor': '#ffffff',
+  'pieLegendTextColor': '#e6e6e6',
+  'pieTitleTextColor': '#ffffff',
+  'pieStrokeColor': '#1a202c',
+  'pie1': '#e05263',
+  'pie2': '#f2a541',
+  'pie3': '#4ea8de'
+}}}%%
 pie title Story Points por Prioridad (202 pts totales)
     "Must (120 pts)" : 120
     "Should (38 pts)" : 38
@@ -103,6 +135,21 @@ pie title Story Points por Prioridad (202 pts totales)
 > ✏️ Actualizar la fila "Completado" al cierre de cada Sprint con los datos reales de la planilla interna / burndown de Linear.
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {
+  'xyChart': {
+    'backgroundColor': '#1a202c',
+    'titleColor': '#ffffff',
+    'xAxisLabelColor': '#e6e6e6',
+    'xAxisTitleColor': '#e6e6e6',
+    'xAxisTickColor': '#a0aec0',
+    'xAxisLineColor': '#a0aec0',
+    'yAxisLabelColor': '#e6e6e6',
+    'yAxisTitleColor': '#e6e6e6',
+    'yAxisTickColor': '#a0aec0',
+    'yAxisLineColor': '#a0aec0',
+    'plotColorPalette': '#e05263, #4ea8de'
+  }
+}}}%%
 xychart-beta
     title "Story Points planificados vs. completados por Sprint"
     x-axis [Sprint1, Sprint2, Sprint3, Sprint4, Sprint5, Sprint6, Sprint7, Sprint8, "Sprint9(cond)"]
@@ -128,6 +175,13 @@ xychart-beta
 ### Estructura de Desglose de Trabajo (EDT) — Anexo 3/4
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {
+  'primaryColor': '#2d3748',
+  'primaryTextColor': '#ffffff',
+  'primaryBorderColor': '#63b3ed',
+  'lineColor': '#a0aec0',
+  'tertiaryColor': '#1a202c'
+}}}%%
 flowchart TD
     ROOT["1.0 BistroLink<br/>Plataforma gastronómica"]
     ROOT --> A1["1.1 Gestión del proyecto<br/>6 paquetes"]
@@ -140,6 +194,5 @@ flowchart TD
     ROOT --> A8["1.8 Calidad y Seguridad<br/>6 paquetes"]
     ROOT --> A9["1.9 Valor Agregado cond.<br/>4 paquetes"]
 
-    style A9 stroke-dasharray: 5 5
+    style A9 stroke-dasharray: 5 5,stroke:#63b3ed,color:#ffffff
 ```
-
